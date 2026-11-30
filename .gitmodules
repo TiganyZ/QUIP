@@ -9,4 +9,5 @@
 	fetchRecursiveSubmodules = on-demand
 [submodule "src/GAP"]
 	path = src/GAP
-	url = https://github.com/libAtoms/GAP
+	url = https://github.com/TiganyZ/GAP.git
+	branch = turbogap-soap-turbo
